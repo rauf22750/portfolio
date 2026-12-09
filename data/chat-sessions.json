@@ -1,6 +1,30 @@
 {
   "sessions": [
     {
+      "id": "3e1c5dcf-6d2f-4bdb-9d04-03b150118c2e",
+      "started_at": "2026-12-09T17:07:53.011Z",
+      "updated_at": "2026-12-09T17:07:53.011Z",
+      "locale": "en",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "page_url": "https://abdulrauf22750.vercel.app/en",
+      "referrer": "https://vercel.com/",
+      "message_count": 1,
+      "preview": "ok can you tell me please about AI",
+      "messages": [
+        {
+          "role": "user",
+          "content": "ok can you tell me please about AI",
+          "created_at": "2026-12-09T17:07:53.011Z"
+        },
+        {
+          "role": "assistant",
+          "content": "Great question! Abdul Rauf has hands-on experience with AI.\n\nPython developer specializing in backend engineering and AI applications. Experienced in FastAPI, Django, REST APIs, LangChain, and LLM integration.\n\nHappy to share more — ask about a specific project or role if you'd like!",
+          "created_at": "2026-12-09T17:07:53.011Z"
+        }
+      ],
+      "read": false
+    },
+    {
       "id": "7d055f41-5ef6-41e0-a042-804286cf6f4f",
       "started_at": "2026-08-17T11:07:00.670Z",
       "updated_at": "2026-08-17T11:07:00.670Z",
